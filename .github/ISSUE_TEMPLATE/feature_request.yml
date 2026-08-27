@@ -1,0 +1,36 @@
+name: Feature request
+description: Suggest a focused improvement or a new algorithm.
+title: "[Feature]: "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or learning goal
+      description: What should become easier, clearer, or possible?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Explain the interaction, algorithm, or implementation you have in mind.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Pathfinding
+        - Adversarial search
+        - Constraint satisfaction
+        - Analytics and persistence
+        - User interface
+        - Build and documentation
+    validations:
+      required: true

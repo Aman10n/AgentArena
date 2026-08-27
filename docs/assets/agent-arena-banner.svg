@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title description">
+  <title id="title">Agent Arena</title>
+  <desc id="description">A dark purple banner showing connected search nodes and the title Interactive AI Algorithm Laboratory.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10101a"/>
+      <stop offset="0.55" stop-color="#1d1b3a"/>
+      <stop offset="1" stop-color="#0e2230"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6366f1"/>
+      <stop offset="0.5" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="320" rx="24" fill="url(#background)"/>
+  <path d="M760 238 C840 104 930 254 1018 116 S1130 92 1166 72" fill="none" stroke="#273650" stroke-width="3"/>
+  <path d="M760 238 C840 104 930 254 1018 116" fill="none" stroke="url(#accent)" stroke-width="7" stroke-linecap="round" filter="url(#glow)"/>
+
+  <g fill="#1e2035" stroke="#6872ff" stroke-width="3">
+    <circle cx="760" cy="238" r="18"/>
+    <circle cx="840" cy="132" r="18"/>
+    <circle cx="930" cy="218" r="18"/>
+    <circle cx="1018" cy="116" r="18"/>
+  </g>
+  <circle cx="760" cy="238" r="9" fill="#22c55e"/>
+  <circle cx="1018" cy="116" r="9" fill="#facc15"/>
+  <circle cx="1108" cy="86" r="18" fill="#1e2035" stroke="#ef4444" stroke-width="3"/>
+  <circle cx="1108" cy="86" r="9" fill="#ef4444"/>
+
+  <g font-family="Inter, Segoe UI, Arial, sans-serif">
+    <text x="72" y="120" fill="#f4f4fb" font-size="58" font-weight="750" letter-spacing="1">AGENT ARENA</text>
+    <text x="75" y="168" fill="#a9abc4" font-size="24">Interactive AI Algorithm Laboratory</text>
+    <rect x="75" y="205" width="128" height="38" rx="19" fill="#242647" stroke="#6366f1"/>
+    <rect x="215" y="205" width="138" height="38" rx="19" fill="#242647" stroke="#8b5cf6"/>
+    <rect x="365" y="205" width="158" height="38" rx="19" fill="#242647" stroke="#38bdf8"/>
+    <text x="139" y="230" fill="#d9daf0" font-size="15" text-anchor="middle">PATHFINDING</text>
+    <text x="284" y="230" fill="#d9daf0" font-size="15" text-anchor="middle">MINIMAX</text>
+    <text x="444" y="230" fill="#d9daf0" font-size="15" text-anchor="middle">CONSTRAINTS</text>
+  </g>
+</svg>
