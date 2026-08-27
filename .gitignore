@@ -1,0 +1,31 @@
+# Maven outputs
+target/
+
+# Legacy/local build outputs
+out/
+lib/
+*.class
+*.jar
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# IDE metadata
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
